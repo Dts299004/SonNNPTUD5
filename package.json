@@ -2,10 +2,10 @@
   "name": "sonnnptud5",
   "version": "1.0.0",
   "description": "",
-  "main": "data.js",
+  "main": "app.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js",
+    "start": "node ./bin/www",
+    "dev": "node ./bin/www",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
